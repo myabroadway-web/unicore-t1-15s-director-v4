@@ -1,3 +1,4 @@
-﻿0b237145456d2ffe4bf6fa6b6f45470abcef5d6ef7539f93f72b70099ae94307  01-t1-15s-visual-director-v4.md
-af2bc505210a8d60d85628ebb01ecb59a8a4d8ab133e21b51431eb301c0a8686  02-capability-and-automation-gaps-v4.md
-e30f2059bf2da83fb6a0cd570007bb0bc134ef33fbf3ab17f8ffa59e1618b874  changed-files.md
+﻿80450984961cff51709c9b1331a3346299b75e80a802cef9b96d61f6893de14c  01-t1-15s-visual-director-v4.md
+513478d86ef3284c217cfdef90b3d8f72a2563874522eabf3730012c35c78eba  02-capability-and-automation-gaps-v4.md
+faabfd65cc24de1bc7edaa62dedd06cc9675a139c9755091068d3c733a284827  03-frame-by-frame-0-3s.md
+4491794af09c5f49e19409b3d0e6b418a1a202ff49fe5a2bc8f3d4de2f5d9a13  changed-files.md
